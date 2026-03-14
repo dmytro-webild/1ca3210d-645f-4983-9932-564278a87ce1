@@ -92,7 +92,7 @@ export default function GalleryPage() {
               title: "Heritage Interiors",
               description: "Explore the beautifully restored traditional Emirati architecture that defines our dining spaces, featuring intricate details and warm ambiance.",
               tag: "Architecture",
-              imageSrc: "http://img.b2bpic.net/free-photo/beautiful-castle-architecture_23-2150754845.jpg",
+              imageSrc: "http://img.b2bpic.net/free-photo/beautiful-castle-architecture_23-2150754845.jpg?_wi=4",
               imageAlt: "Old House Restaurant interior with traditional Emirati décor",
             },
             {
@@ -100,7 +100,7 @@ export default function GalleryPage() {
               title: "Comfortable Seating",
               description: "Our thoughtfully designed dining areas provide comfort and intimacy, creating the perfect setting for romantic dinners, family gatherings, or business meetings.",
               tag: "Ambiance",
-              imageSrc: "http://img.b2bpic.net/free-photo/side-view-wild-berries-clay-pot-table_141793-3800.jpg",
+              imageSrc: "http://img.b2bpic.net/free-photo/side-view-wild-berries-clay-pot-table_141793-3800.jpg?_wi=2",
               imageAlt: "Luxury Arabic restaurant seating area",
             },
             {
@@ -108,7 +108,7 @@ export default function GalleryPage() {
               title: "Architectural Details",
               description: "Admire the intricate mashrabiya windows and ornate wooden elements that showcase traditional Islamic geometric patterns and Emirati craftsmanship.",
               tag: "Design",
-              imageSrc: "http://img.b2bpic.net/free-vector/elegant-arabic-pattern_1111-218.jpg",
+              imageSrc: "http://img.b2bpic.net/free-vector/elegant-arabic-pattern_1111-218.jpg?_wi=3",
               imageAlt: "Traditional mashrabiya lattice window pattern",
             },
             {
@@ -116,7 +116,7 @@ export default function GalleryPage() {
               title: "Our Team",
               description: "Meet the dedicated professionals who bring warmth, expertise, and genuine hospitality to every dining experience at Old House Restaurant.",
               tag: "Hospitality",
-              imageSrc: "http://img.b2bpic.net/free-photo/two-barkeepers-with-cake_23-2147821205.jpg",
+              imageSrc: "http://img.b2bpic.net/free-photo/two-barkeepers-with-cake_23-2147821205.jpg?_wi=8",
               imageAlt: "Professional restaurant staff portrait",
             },
           ]}
@@ -146,7 +146,7 @@ export default function GalleryPage() {
               name: "Grilled Fresh Fish",
               price: "AED 85",
               variant: "Seafood Specialty",
-              imageSrc: "http://img.b2bpic.net/free-photo/top-view-delicious-dish-assortment_23-2148494029.jpg",
+              imageSrc: "http://img.b2bpic.net/free-photo/top-view-delicious-dish-assortment_23-2148494029.jpg?_wi=5",
               imageAlt: "Fresh grilled fish with traditional spices",
             },
             {
@@ -154,7 +154,7 @@ export default function GalleryPage() {
               name: "Traditional Emirati Feast",
               price: "AED 95",
               variant: "Heritage Cuisine",
-              imageSrc: "http://img.b2bpic.net/free-photo/mushrooms-sauce-with-fried-fries_140725-2814.jpg",
+              imageSrc: "http://img.b2bpic.net/free-photo/mushrooms-sauce-with-fried-fries_140725-2814.jpg?_wi=4",
               imageAlt: "Authentic Emirati meal platter",
             },
             {
@@ -162,7 +162,7 @@ export default function GalleryPage() {
               name: "Premium Grilled Meats",
               price: "AED 110",
               variant: "BBQ Selection",
-              imageSrc: "http://img.b2bpic.net/free-photo/lamb-kebab-rice-pepper-onion-tomato-side-view_140725-11282.jpg",
+              imageSrc: "http://img.b2bpic.net/free-photo/lamb-kebab-rice-pepper-onion-tomato-side-view_140725-11282.jpg?_wi=4",
               imageAlt: "Assorted grilled meat kebabs",
             },
             {
@@ -170,7 +170,7 @@ export default function GalleryPage() {
               name: "Persian Saffron Rice",
               price: "AED 75",
               variant: "Persian Special",
-              imageSrc: "http://img.b2bpic.net/free-photo/top-view-dushpara-with-pomegranate-seeds-vinegar-dough-board-table_176474-3346.jpg",
+              imageSrc: "http://img.b2bpic.net/free-photo/top-view-dushpara-with-pomegranate-seeds-vinegar-dough-board-table_176474-3346.jpg?_wi=3",
               imageAlt: "Aromatic Persian saffron rice",
             },
             {
@@ -178,7 +178,7 @@ export default function GalleryPage() {
               name: "Spiced Indian Curry",
               price: "AED 80",
               variant: "Indian Specialty",
-              imageSrc: "http://img.b2bpic.net/free-vector/gradient-indian-food-restaurant-landing-page_23-2149427391.jpg",
+              imageSrc: "http://img.b2bpic.net/free-vector/gradient-indian-food-restaurant-landing-page_23-2149427391.jpg?_wi=3",
               imageAlt: "Aromatic Indian curry with rice",
             },
           ]}

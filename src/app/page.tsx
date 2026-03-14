@@ -105,7 +105,7 @@ export default function HomePage() {
           buttonAnimation="slide-up"
           mediaItems={[
             {
-              imageSrc: "http://img.b2bpic.net/free-photo/beautiful-castle-architecture_23-2150754845.jpg",
+              imageSrc: "http://img.b2bpic.net/free-photo/beautiful-castle-architecture_23-2150754845.jpg?_wi=1",
               imageAlt: "Old House Restaurant Interior with Traditional Emirati Décor",
             },
           ]}
@@ -129,7 +129,7 @@ export default function HomePage() {
               title: "Exceptional Service",
               description: "Our professional team ensures every guest feels welcomed and cared for, with attentive service that honors your dining experience.",
               tag: "Premium Service",
-              imageSrc: "http://img.b2bpic.net/free-photo/beautiful-castle-architecture_23-2150754845.jpg",
+              imageSrc: "http://img.b2bpic.net/free-photo/beautiful-castle-architecture_23-2150754845.jpg?_wi=2",
               imageAlt: "Premium service icon",
             },
             {
@@ -137,7 +137,7 @@ export default function HomePage() {
               title: "Fresh & Generous Portions",
               description: "Every dish is prepared with the freshest ingredients sourced daily. Our generous portions reflect our commitment to value and satisfaction.",
               tag: "Quality Assured",
-              imageSrc: "http://img.b2bpic.net/free-photo/top-view-delicious-dish-assortment_23-2148494029.jpg",
+              imageSrc: "http://img.b2bpic.net/free-photo/top-view-delicious-dish-assortment_23-2148494029.jpg?_wi=1",
               imageAlt: "Fresh ingredients icon",
             },
             {
@@ -145,7 +145,7 @@ export default function HomePage() {
               title: "Unique Heritage Ambiance",
               description: "Dine surrounded by stunning traditional Emirati architecture, intricate mashrabiya windows, and ornate wooden details that transport you through time.",
               tag: "Cultural Experience",
-              imageSrc: "http://img.b2bpic.net/free-vector/elegant-arabic-pattern_1111-218.jpg",
+              imageSrc: "http://img.b2bpic.net/free-vector/elegant-arabic-pattern_1111-218.jpg?_wi=1",
               imageAlt: "Heritage architecture icon",
             },
             {
@@ -153,7 +153,7 @@ export default function HomePage() {
               title: "Affordable Luxury",
               description: "Experience premium dining without the premium price tag. We believe heritage and quality should be accessible to everyone.",
               tag: "Best Value",
-              imageSrc: "http://img.b2bpic.net/free-photo/beautiful-castle-architecture_23-2150754845.jpg",
+              imageSrc: "http://img.b2bpic.net/free-photo/beautiful-castle-architecture_23-2150754845.jpg?_wi=3",
               imageAlt: "Affordable pricing icon",
             },
           ]}
@@ -184,7 +184,7 @@ export default function HomePage() {
               name: "Grilled Fresh Fish",
               price: "AED 85",
               variant: "Seafood Specialty",
-              imageSrc: "http://img.b2bpic.net/free-photo/top-view-delicious-dish-assortment_23-2148494029.jpg",
+              imageSrc: "http://img.b2bpic.net/free-photo/top-view-delicious-dish-assortment_23-2148494029.jpg?_wi=2",
               imageAlt: "Fresh grilled fish with traditional spices",
             },
             {
@@ -192,7 +192,7 @@ export default function HomePage() {
               name: "Traditional Emirati Feast",
               price: "AED 95",
               variant: "Heritage Cuisine",
-              imageSrc: "http://img.b2bpic.net/free-photo/mushrooms-sauce-with-fried-fries_140725-2814.jpg",
+              imageSrc: "http://img.b2bpic.net/free-photo/mushrooms-sauce-with-fried-fries_140725-2814.jpg?_wi=1",
               imageAlt: "Authentic Emirati meal platter",
             },
             {
@@ -200,7 +200,7 @@ export default function HomePage() {
               name: "Premium Grilled Meats",
               price: "AED 110",
               variant: "BBQ Selection",
-              imageSrc: "http://img.b2bpic.net/free-photo/lamb-kebab-rice-pepper-onion-tomato-side-view_140725-11282.jpg",
+              imageSrc: "http://img.b2bpic.net/free-photo/lamb-kebab-rice-pepper-onion-tomato-side-view_140725-11282.jpg?_wi=1",
               imageAlt: "Assorted grilled meat kebabs",
             },
             {
@@ -208,7 +208,7 @@ export default function HomePage() {
               name: "Persian Saffron Rice",
               price: "AED 75",
               variant: "Persian Special",
-              imageSrc: "http://img.b2bpic.net/free-photo/top-view-dushpara-with-pomegranate-seeds-vinegar-dough-board-table_176474-3346.jpg",
+              imageSrc: "http://img.b2bpic.net/free-photo/top-view-dushpara-with-pomegranate-seeds-vinegar-dough-board-table_176474-3346.jpg?_wi=1",
               imageAlt: "Aromatic Persian saffron rice",
             },
             {
@@ -216,7 +216,7 @@ export default function HomePage() {
               name: "Spiced Indian Curry",
               price: "AED 80",
               variant: "Indian Specialty",
-              imageSrc: "http://img.b2bpic.net/free-vector/gradient-indian-food-restaurant-landing-page_23-2149427391.jpg",
+              imageSrc: "http://img.b2bpic.net/free-vector/gradient-indian-food-restaurant-landing-page_23-2149427391.jpg?_wi=1",
               imageAlt: "Aromatic Indian curry with rice",
             },
           ]}
@@ -247,7 +247,7 @@ export default function HomePage() {
               role: "Frequent Guest",
               company: "Dubai",
               rating: 5,
-              imageSrc: "http://img.b2bpic.net/free-photo/two-barkeepers-with-cake_23-2147821205.jpg",
+              imageSrc: "http://img.b2bpic.net/free-photo/two-barkeepers-with-cake_23-2147821205.jpg?_wi=1",
               imageAlt: "Guest portrait",
             },
             {
@@ -256,7 +256,7 @@ export default function HomePage() {
               role: "Business Owner",
               company: "Abu Dhabi",
               rating: 5,
-              imageSrc: "http://img.b2bpic.net/free-photo/two-barkeepers-with-cake_23-2147821205.jpg",
+              imageSrc: "http://img.b2bpic.net/free-photo/two-barkeepers-with-cake_23-2147821205.jpg?_wi=2",
               imageAlt: "Guest portrait",
             },
             {
@@ -265,7 +265,7 @@ export default function HomePage() {
               role: "Food Blogger",
               company: "Dubai",
               rating: 5,
-              imageSrc: "http://img.b2bpic.net/free-photo/two-barkeepers-with-cake_23-2147821205.jpg",
+              imageSrc: "http://img.b2bpic.net/free-photo/two-barkeepers-with-cake_23-2147821205.jpg?_wi=3",
               imageAlt: "Guest portrait",
             },
             {
@@ -274,7 +274,7 @@ export default function HomePage() {
               role: "Family Gatherings",
               company: "Dubai",
               rating: 5,
-              imageSrc: "http://img.b2bpic.net/free-photo/two-barkeepers-with-cake_23-2147821205.jpg",
+              imageSrc: "http://img.b2bpic.net/free-photo/two-barkeepers-with-cake_23-2147821205.jpg?_wi=4",
               imageAlt: "Guest portrait",
             },
             {
@@ -283,7 +283,7 @@ export default function HomePage() {
               role: "Special Events Host",
               company: "Dubai",
               rating: 5,
-              imageSrc: "http://img.b2bpic.net/free-photo/two-barkeepers-with-cake_23-2147821205.jpg",
+              imageSrc: "http://img.b2bpic.net/free-photo/two-barkeepers-with-cake_23-2147821205.jpg?_wi=5",
               imageAlt: "Guest portrait",
             },
             {
@@ -292,7 +292,7 @@ export default function HomePage() {
               role: "Heritage Enthusiast",
               company: "Dubai",
               rating: 5,
-              imageSrc: "http://img.b2bpic.net/free-photo/two-barkeepers-with-cake_23-2147821205.jpg",
+              imageSrc: "http://img.b2bpic.net/free-photo/two-barkeepers-with-cake_23-2147821205.jpg?_wi=6",
               imageAlt: "Guest portrait",
             },
           ]}

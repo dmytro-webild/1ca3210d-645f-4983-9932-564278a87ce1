@@ -110,7 +110,7 @@ export default function AboutPage() {
               title: "Historic Architecture",
               description: "Our beautifully restored traditional Emirati house showcases intricate mashrabiya windows, ornate wooden doors, and authentic heritage design elements.",
               tag: "Heritage Building",
-              imageSrc: "http://img.b2bpic.net/free-vector/elegant-arabic-pattern_1111-218.jpg",
+              imageSrc: "http://img.b2bpic.net/free-vector/elegant-arabic-pattern_1111-218.jpg?_wi=2",
               imageAlt: "Traditional mashrabiya lattice window pattern",
             },
             {
@@ -118,7 +118,7 @@ export default function AboutPage() {
               title: "Welcoming Atmosphere",
               description: "Step into a warm, intimate setting where every detail celebrates Emirati hospitality. Our thoughtfully designed spaces create the perfect backdrop for memorable dining.",
               tag: "Cultural Space",
-              imageSrc: "http://img.b2bpic.net/free-photo/side-view-wild-berries-clay-pot-table_141793-3800.jpg",
+              imageSrc: "http://img.b2bpic.net/free-photo/side-view-wild-berries-clay-pot-table_141793-3800.jpg?_wi=1",
               imageAlt: "Luxury Arabic restaurant seating area",
             },
             {
@@ -134,7 +134,7 @@ export default function AboutPage() {
               title: "Community Connection",
               description: "More than a restaurant, we're a gathering place where families, friends, and travelers connect over authentic cuisine and shared appreciation for heritage.",
               tag: "Social Hub",
-              imageSrc: "http://img.b2bpic.net/free-photo/two-barkeepers-with-cake_23-2147821205.jpg",
+              imageSrc: "http://img.b2bpic.net/free-photo/two-barkeepers-with-cake_23-2147821205.jpg?_wi=7",
               imageAlt: "Professional restaurant staff providing hospitality",
             },
           ]}

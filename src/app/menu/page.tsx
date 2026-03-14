@@ -118,7 +118,7 @@ export default function MenuPage() {
               name: "Hummus Trio",
               price: "AED 28",
               variant: "Classic Lebanese",
-              imageSrc: "http://img.b2bpic.net/free-photo/mushrooms-sauce-with-fried-fries_140725-2814.jpg",
+              imageSrc: "http://img.b2bpic.net/free-photo/mushrooms-sauce-with-fried-fries_140725-2814.jpg?_wi=2",
               imageAlt: "Creamy hummus selection",
             },
             {
@@ -126,7 +126,7 @@ export default function MenuPage() {
               name: "Traditional Mezze Platter",
               price: "AED 45",
               variant: "Shared Appetizer",
-              imageSrc: "http://img.b2bpic.net/free-photo/top-view-delicious-dish-assortment_23-2148494029.jpg",
+              imageSrc: "http://img.b2bpic.net/free-photo/top-view-delicious-dish-assortment_23-2148494029.jpg?_wi=3",
               imageAlt: "Selection of mezze dishes",
             },
             {
@@ -134,7 +134,7 @@ export default function MenuPage() {
               name: "Lamb Kibbeh",
               price: "AED 32",
               variant: "Authentic Levantine",
-              imageSrc: "http://img.b2bpic.net/free-photo/lamb-kebab-rice-pepper-onion-tomato-side-view_140725-11282.jpg",
+              imageSrc: "http://img.b2bpic.net/free-photo/lamb-kebab-rice-pepper-onion-tomato-side-view_140725-11282.jpg?_wi=2",
               imageAlt: "Golden lamb kibbeh",
             },
           ]}
@@ -164,7 +164,7 @@ export default function MenuPage() {
               name: "Hammour - Grilled Local Fish",
               price: "AED 95",
               variant: "House Specialty",
-              imageSrc: "http://img.b2bpic.net/free-photo/top-view-delicious-dish-assortment_23-2148494029.jpg",
+              imageSrc: "http://img.b2bpic.net/free-photo/top-view-delicious-dish-assortment_23-2148494029.jpg?_wi=4",
               imageAlt: "Perfectly grilled hammour fish",
             },
             {
@@ -172,7 +172,7 @@ export default function MenuPage() {
               name: "Lamb Charcoal Grilled",
               price: "AED 110",
               variant: "Premium Selection",
-              imageSrc: "http://img.b2bpic.net/free-photo/lamb-kebab-rice-pepper-onion-tomato-side-view_140725-11282.jpg",
+              imageSrc: "http://img.b2bpic.net/free-photo/lamb-kebab-rice-pepper-onion-tomato-side-view_140725-11282.jpg?_wi=3",
               imageAlt: "Tender grilled lamb chops",
             },
             {
@@ -180,7 +180,7 @@ export default function MenuPage() {
               name: "Tharid - Emirati Bread Stew",
               price: "AED 75",
               variant: "Heritage Classic",
-              imageSrc: "http://img.b2bpic.net/free-photo/mushrooms-sauce-with-fried-fries_140725-2814.jpg",
+              imageSrc: "http://img.b2bpic.net/free-photo/mushrooms-sauce-with-fried-fries_140725-2814.jpg?_wi=3",
               imageAlt: "Traditional Emirati tharid",
             },
             {
@@ -188,7 +188,7 @@ export default function MenuPage() {
               name: "Tahdig with Saffron Rice",
               price: "AED 85",
               variant: "Persian Treasures",
-              imageSrc: "http://img.b2bpic.net/free-photo/top-view-dushpara-with-pomegranate-seeds-vinegar-dough-board-table_176474-3346.jpg",
+              imageSrc: "http://img.b2bpic.net/free-photo/top-view-dushpara-with-pomegranate-seeds-vinegar-dough-board-table_176474-3346.jpg?_wi=2",
               imageAlt: "Golden saffron rice with tahdig",
             },
             {
@@ -196,7 +196,7 @@ export default function MenuPage() {
               name: "Biryani - Spiced Rice Medley",
               price: "AED 80",
               variant: "Indian Favorite",
-              imageSrc: "http://img.b2bpic.net/free-vector/gradient-indian-food-restaurant-landing-page_23-2149427391.jpg",
+              imageSrc: "http://img.b2bpic.net/free-vector/gradient-indian-food-restaurant-landing-page_23-2149427391.jpg?_wi=2",
               imageAlt: "Aromatic biryani with spices",
             },
           ]}
